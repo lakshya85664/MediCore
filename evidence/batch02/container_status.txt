@@ -1,0 +1,6 @@
+NAME                   IMAGE                    COMMAND                  SERVICE     CREATED          STATUS                    PORTS
+medicore-analytics-1   medicore-analytics       "uvicorn main:app --…"   analytics   4 minutes ago    Up 4 minutes (healthy)    
+medicore-api-1         medicore-api             "docker-entrypoint.s…"   api         4 minutes ago    Up 4 minutes (healthy)    4200/tcp
+medicore-postgres-1    pgvector/pgvector:pg16   "docker-entrypoint.s…"   postgres    20 minutes ago   Up 20 minutes (healthy)   5432/tcp
+medicore-redis-1       redis:7-alpine           "docker-entrypoint.s…"   redis       20 minutes ago   Up 20 minutes (healthy)   6379/tcp
+medicore-web-1         medicore-web             "docker-entrypoint.s…"   web         13 minutes ago   Up 13 minutes             127.0.0.1:8084->3000/tcp
