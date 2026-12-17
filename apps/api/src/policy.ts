@@ -1,0 +1,4 @@
+export const roles=['patient','receptionist','doctor','nurse','lab_technician','billing_officer','administrator'] as const;
+export const writers:Record<string,string[]>={encounter:['doctor','nurse'],diagnosis:['doctor'],prescription:['doctor'],lab_order:['doctor'],lab_result:['lab_technician'],invoice:['billing_officer']};
+export const readers:Record<string,string[]>={encounter:['patient','doctor','nurse'],diagnosis:['patient','doctor','nurse'],prescription:['patient','doctor','nurse'],lab_order:['patient','doctor','nurse','lab_technician'],lab_result:['patient','doctor','nurse','lab_technician'],invoice:['patient','billing_officer']};
+export function transition(from:string,to:string){return ({booked:['checked_in','cancelled'],checked_in:['completed','cancelled']} as Record<string,string[]>)[from]?.includes(to)??false;}

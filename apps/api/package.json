@@ -1,0 +1,1 @@
+{"name":"medicore-api","private":true,"type":"module","scripts":{"start":"tsx src/server.ts","test":"tsx --test src/*.test.ts"},"dependencies":{"express":"^5.1.0","pg":"^8.16.0","zod":"^3.25.0","jsonwebtoken":"^9.0.2","bcryptjs":"^3.0.2","helmet":"^8.1.0","express-rate-limit":"^7.5.0","tsx":"^4.19.0"},"devDependencies":{"supertest":"^7.1.0","typescript":"^5.8.0"}}

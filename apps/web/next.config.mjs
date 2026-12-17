@@ -1,0 +1,1 @@
+export default {async rewrites(){return [{source:'/api/:path*',destination:'http://api:4200/api/:path*'}]}};

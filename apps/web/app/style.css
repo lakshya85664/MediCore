@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;body{background:#f1f5f9;color:#0f172a}input,select,textarea{border:1px solid #94a3b8;border-radius:6px;padding:8px;width:100%}button{background:#0f766e;color:white;padding:9px 15px;border-radius:6px}label{display:block;margin:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}
