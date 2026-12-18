@@ -1,0 +1,3 @@
+# Verification and limitations
+Local Batch 04A reported 20 API unit tests, 5 analytics tests and 16 live checks passing. CI is configured but not yet executed on GitHub. OpenAPI request schemas are source-derived; response schemas and role annotations are incomplete. Postman requests require manually selected role and resource IDs. No real payments, clinical advice or outbound messages. Remaining gaps include full FHIR resource coverage, MCP transport, durable worker, full ingestion pipeline, streaming, production monitoring, dependency scanning, protected branch enforcement, comprehensive concurrency/cross-tenant tests and verified public HTTPS deployment. Do not treat the planning percentage as a formal assessment score.
+
