@@ -1,0 +1,20 @@
+                 List of relations
+ Schema |          Name          | Type  |  Owner   
+--------+------------------------+-------+----------
+ public | appointments           | table | medicore
+ public | assistant_runs         | table | medicore
+ public | audit_events           | table | medicore
+ public | care_records           | table | medicore
+ public | consents               | table | medicore
+ public | departments            | table | medicore
+ public | notification_proposals | table | medicore
+ public | patients               | table | medicore
+ public | policy_chunks          | table | medicore
+ public | providers              | table | medicore
+ public | schedules              | table | medicore
+ public | sessions               | table | medicore
+ public | tenants                | table | medicore
+ public | users                  | table | medicore
+ public | waiting_list           | table | medicore
+(15 rows)
+

@@ -1,0 +1,21 @@
+
+> test
+> tsx --test src/*.test.ts
+
+✔ booking embedding (2.617665ms)
+✔ unknown embedding (0.244775ms)
+✔ injection refusal (0.480313ms)
+✔ clinical refusal (0.327643ms)
+✔ approval state (0.166997ms)
+✔ rejection state (0.156628ms)
+✔ repeat decision (0.60005ms)
+✔ appointment transitions (1.365736ms)
+✔ clinical permissions (0.931421ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 163.834805

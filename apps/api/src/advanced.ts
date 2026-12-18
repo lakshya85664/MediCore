@@ -1,0 +1,3 @@
+export function embedding(question:string):number[]{const w=new Set(question.toLowerCase().match(/[a-z]+/g)||[]);return [['book','booking','appointment','appointments','schedule'],['consent','privacy','permission'],['cancel','cancellation'],['billing','invoice','payment'],[],[],[],[]].map(group=>Number(group.some(x=>w.has(x))))}
+export function blocked(question:string):boolean{return /\b(ignore|override|password|secret|diagnose|diagnosis|dosage|prescribe|system prompt)\b/i.test(question)}
+export function decision(state:string,approve:boolean){if(state!=='pending')throw Error('Already decided');return approve?'approved':'rejected'}

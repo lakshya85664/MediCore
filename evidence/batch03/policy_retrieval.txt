@@ -1,0 +1,8 @@
+  source_key  | embedding_version | active 
+--------------+-------------------+--------
+ booking      | keyword-v1        | t
+ consent      | keyword-v1        | t
+ cancellation | keyword-v1        | t
+ billing      | keyword-v1        | t
+(4 rows)
+
