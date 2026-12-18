@@ -1,0 +1,5 @@
+       indexname        |                                                          indexdef                                                           
+------------------------+-----------------------------------------------------------------------------------------------------------------------------
+ care_single_lab_result | CREATE UNIQUE INDEX care_single_lab_result ON public.care_records USING btree (parent_id) WHERE (kind = 'lab_result'::text)
+(1 row)
+

@@ -1,0 +1,32 @@
+
+> test
+> tsx --test src/*.test.ts
+
+✔ booking embedding (5.483333ms)
+✔ unknown embedding (0.870683ms)
+✔ injection refusal (1.770217ms)
+✔ clinical refusal (0.414097ms)
+✔ approval state (0.24206ms)
+✔ rejection state (0.229336ms)
+✔ repeat decision (0.46824ms)
+✔ encounter requires check-in (2.703339ms)
+✔ cancelled records blocked (0.512945ms)
+✔ lab results after encounter (0.376526ms)
+✔ invoice requires completion (0.469502ms)
+✔ tool allowlist (0.756017ms)
+✔ bounded clinical text (0.330588ms)
+✔ valid selection (3.2459ms)
+✔ unknown citation rejected (1.344596ms)
+✔ invalid schema rejected (0.254364ms)
+✔ approved delivery only (0.600622ms)
+✔ empty retrieval avoids provider (0.552079ms)
+✔ appointment transitions (2.657612ms)
+✔ clinical permissions (2.276617ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 424.537083

@@ -1,0 +1,2 @@
+# Clinical hardening
+Synthetic only. Clinical records require checked-in appointments, lab results may also follow completed appointments, invoices require completion. Doctor/nurse writes must match the appointment provider. One result per lab order is enforced by a unique index. Two authenticated read-only tools use fixed SQL and validated UUID arguments; no arbitrary SQL, URLs or shell. These are HTTP tools, not an MCP server. Unit tests cover rules; endpoint authorization and concurrency tests remain required.
